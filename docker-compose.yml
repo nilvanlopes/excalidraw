@@ -1,6 +1,6 @@
 services:
   excalidraw-canvas:
-    image: ghcr.io/yctimlin/mcp_excalidraw-canvas:latest@sha256:9aa7adaabc049bcdc75c27feed20d1d5f89ef15ae9fe8c5346f8fa8269e1ee13
+    image: ghcr.io/yctimlin/mcp_excalidraw-canvas:latest@sha256:2d856def9dd4f9a49b1865e66dc872b1f5d1530cc32900a73b178058b139955e
     container_name: excalidraw-canvas
     ports:
       - "127.0.0.1:3000:3000"
